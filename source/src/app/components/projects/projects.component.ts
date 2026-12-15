@@ -63,7 +63,7 @@ const PROJECTS_CONTENT: Record<Language, ProjectsContent> = {
           'Notificaciones de confirmación y avisos sobre los pedidos',
           'Acceso 24/7 para gestionar pedidos desde el móvil',
         ],
-        technologies: ['Flutter', 'Supabase'],
+        technologies: ['Flutter', 'Supabase', 'REST API', 'Integraciones'],
         mockupUrl: 'assets/cremositos.png',
         demoUrl: 'https://apps.apple.com/es/app/cremositos-gourmet/id6832999366',
         stats: [
@@ -109,7 +109,7 @@ const PROJECTS_CONTENT: Record<Language, ProjectsContent> = {
           'Integraciones para distintas áreas del negocio',
           'Panel operativo simple y rápido',
         ],
-        technologies: ['Go', 'Angular', 'TypeScript', 'AWS', 'REST API', 'Integrations'],
+        technologies: ['Go', 'Angular', 'TypeScript', 'AWS', 'REST API'],
         mockupUrl: 'https://cloudpoint.es/assets/banner.png',
         demoUrl: 'https://apps.apple.com/es/app/cloudpoint/id6798285786',
         stats: [
@@ -184,7 +184,7 @@ const PROJECTS_CONTENT: Record<Language, ProjectsContent> = {
           'Get order confirmations and updates',
           'Manage orders from your phone 24/7',
         ],
-        technologies: ['Flutter', 'Supabase'],
+        technologies: ['Flutter', 'Supabase', 'REST API', 'Integrations'],
         mockupUrl: 'assets/cremositos.png',
         demoUrl: 'https://apps.apple.com/es/app/cremositos-gourmet/id6832999366',
         stats: [
@@ -230,7 +230,7 @@ const PROJECTS_CONTENT: Record<Language, ProjectsContent> = {
           'Integrations across key business workflows',
           'Simple and fast operations dashboard',
         ],
-        technologies: ['Go', 'Angular', 'TypeScript', 'AWS', 'REST API', 'Integrations'],
+        technologies: ['Go', 'Angular', 'TypeScript', 'AWS', 'REST API'],
         mockupUrl: 'https://cloudpoint.es/assets/banner.png',
         demoUrl: 'https://apps.apple.com/es/app/cloudpoint/id6798285786',
         stats: [
