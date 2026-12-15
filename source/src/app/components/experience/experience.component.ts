@@ -37,9 +37,9 @@ const EXPERIENCE_CONTENT: Record<Language, ExperienceContent> = {
   es: {
     sectionTitle: 'Trayectoria Profesional',
     sectionSubtitle: 'Mi experiencia y crecimiento en el desarrollo de software',
-    educationTitle: 'Formacion Academica',
-    degreeTitle: 'Graduado en Ingenieria Informatica',
-    degreeSpecialization: 'Especialidad en Tecnologias de la Informacion',
+    educationTitle: 'Formación Académica',
+    degreeTitle: 'Graduado en Ingeniería Informática',
+    degreeSpecialization: 'Especialidad en Tecnologías de la Información',
     university: 'Universidad de Oviedo',
     languagesTitle: 'Idiomas',
     certifiedLabel: 'Certificado',
@@ -50,9 +50,9 @@ const EXPERIENCE_CONTENT: Record<Language, ExperienceContent> = {
         location: 'Madrid - Remoto',
         period: 'Agosto 2023 - Actualidad',
         description:
-          'Despliegue de infraestructura en AWS y gestion de procesos DevOps de CI/CD. Uso de AWS CDK en TypeScript, mantenimiento y observabilidad de sistemas Java mediante Datadog y AWS CloudWatch Logs.',
+          'Despliegue de infraestructura en AWS y gestión de procesos DevOps de CI/CD. Uso de AWS CDK en TypeScript, mantenimiento y observabilidad de sistemas Java mediante Datadog y AWS CloudWatch Logs.',
         caption:
-          'Desarrollo de aplicaciones web con Angular y NodeJS, despliegue mediante pipelines CI/CD en GitHub Actions, y contenerizacion de servicios usando Docker y Kubernetes (EKS).',
+          'Desarrollo de aplicaciones web con Angular y NodeJS, despliegue mediante pipelines CI/CD en GitHub Actions, y contenerización de servicios usando Docker y Kubernetes (EKS).',
         technologies: ['AWS CDK', 'TypeScript', 'Java', 'Angular', 'NodeJS', 'Docker', 'Kubernetes', 'GitHub Actions', 'Datadog'],
         companyLogo: 'https://notes.rithum.com/logos/Rithum-logo-mark-purple.png',
       },
@@ -62,28 +62,28 @@ const EXPERIENCE_CONTENT: Record<Language, ExperienceContent> = {
         location: 'Oviedo, Asturias - Remoto',
         period: 'Septiembre 2022 - Julio 2023',
         description:
-          'Disenio de arquitecturas cloud en AWS utilizando CDK y CloudFormation. Implementacion de IaC con AWS CDK en Python para despliegue de recursos, complementada con Terraform para Azure.',
+          'Diseño de arquitecturas cloud en AWS utilizando CDK y CloudFormation. Implementación de IaC con AWS CDK en Python para despliegue de recursos, complementada con Terraform para Azure.',
         caption:
-          'Integracion de despliegues en pipelines de GitLab CI/CD y elaboracion de diagramas tecnicos de arquitecturas bajo metodologias agiles y Scrum.',
+          'Integración de despliegues en pipelines de GitLab CI/CD y elaboración de diagramas técnicos de arquitecturas bajo metodologías ágiles y Scrum.',
         technologies: ['AWS CDK', 'Python', 'CloudFormation', 'Terraform', 'Azure', 'GitLab CI/CD', 'Scrum'],
         companyLogo: 'https://www.redseguridad.com/wp-content/uploads/sites/2/2024/07/nttdata-logofutureblue-1500x1000px-750x500.png',
       },
       {
         position: 'Backend Developer',
-        company: 'TSK, Electronica y Electricidad',
-        location: 'Gijon, Asturias - Presencial',
+        company: 'TSK, Electrónica y Electricidad',
+        location: 'Gijón, Asturias - Presencial',
         period: 'Agosto 2021 - Enero 2022',
         description: 'Infraestructura web basada en microservicios desplegados en contenedores.',
         caption:
-          'Desarrollo de APIs REST con Java Spring Boot, con foco en escalabilidad y despliegue mediante contenedores Docker usando pipelines de CI/CD en Jenkins. Aplicaciones siguiendo buenas practicas como el patron de capas y principios de microservicios, integradas con bases de datos SQL (MySQL y PostgreSQL), NoSQL (Cassandra y MongoDB), y otros servicios REST y SOAP.',
+          'Desarrollo de APIs REST con Java Spring Boot, con foco en escalabilidad y despliegue mediante contenedores Docker usando pipelines de CI/CD en Jenkins. Aplicaciones siguiendo buenas prácticas como el patrón de capas y principios de microservicios, integradas con bases de datos SQL (MySQL y PostgreSQL), NoSQL (Cassandra y MongoDB), y otros servicios REST y SOAP.',
         technologies: ['Java', 'Spring Boot', 'Docker', 'Jenkins', 'MySQL', 'PostgreSQL', 'MongoDB', 'Cassandra', 'REST/SOAP'],
         companyLogo: 'https://www.grupotsk.com/wp-content/themes/tsk/img/logo-tsk.png',
       },
     ],
     spokenLanguages: [
-      { name: 'Espanol', level: 'Nativo' },
-      { name: 'Ingles', level: 'Cambridge Advanced C1', certified: true },
-      { name: 'Frances', level: 'Nivel Intermedio' },
+      { name: 'Español', level: 'Nativo' },
+      { name: 'Inglés', level: 'Cambridge Advanced C1', certified: true },
+      { name: 'Francés', level: 'Nivel Intermedio' },
     ],
   },
   en: {
@@ -122,8 +122,8 @@ const EXPERIENCE_CONTENT: Record<Language, ExperienceContent> = {
       },
       {
         position: 'Backend Developer',
-        company: 'TSK, Electronica y Electricidad',
-        location: 'Gijon, Asturias - On-site',
+        company: 'TSK, Electrónica y Electricidad',
+        location: 'Gijón, Asturias - On-site',
         period: 'August 2021 - January 2022',
         description: 'Web infrastructure based on microservices deployed in containers.',
         caption:

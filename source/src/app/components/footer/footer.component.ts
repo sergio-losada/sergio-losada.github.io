@@ -19,12 +19,12 @@ interface FooterText {
 
 const FOOTER_TEXT: Record<Language, FooterText> = {
   es: {
-    contactTitle: 'Hablamos?',
+    contactTitle: '¿Hablamos?',
     contactSubtitle: 'Estoy abierto a nuevos proyectos y oportunidades',
-    phoneLabel: 'Telefono',
-    locationLabel: 'Ubicacion',
-    locationValue: 'Asturias, Espana',
-    ctaTitle: 'Tienes un proyecto en mente?',
+    phoneLabel: 'Teléfono',
+    locationLabel: 'Ubicación',
+    locationValue: 'Asturias, España',
+    ctaTitle: '¿Tienes un proyecto en mente?',
     ctaDescription: 'Estoy disponible para discutir nuevas oportunidades o proyectos interesantes.',
     emailButton: 'Enviar Email',
     rightsReserved: 'Todos los derechos reservados.',

@@ -34,13 +34,13 @@ const PROFILE_TEXT: Record<Language, ProfileText> = {
     imageAlt: 'Mi foto de perfil',
     jobTitle: 'Ingeniero de Software',
     description:
-      'Graduado en Ingenieria Informatica en Tecnologias de la Informacion por la Universidad de Oviedo, actualmente trabajando como Ingeniero de Software con experiencia en el desarrollo de soluciones Web Full Stack y despliegue de infraestructuras en la nube.',
+      'Graduado en Ingeniería Informática en Tecnologías de la Información por la Universidad de Oviedo, actualmente trabajando como Ingeniero de Software con experiencia en el desarrollo de soluciones Web Full Stack y despliegue de infraestructuras en la nube.',
     caption: 'Especializado en arquitecturas Cloud, microservicios y DevOps.',
     contactButton: 'Contactar',
-    techTitle: 'Stack Tecnologico Principal',
+    techTitle: 'Stack Tecnológico Principal',
     stats: [
       { value: '5+', label: 'Años de Experiencia' },
-      { value: '10+', label: 'Tecnologias Dominadas' },
+      { value: '10+', label: 'Tecnologías Dominadas' },
       { value: '100%', label: 'Proyectos Entregados' },
     ],
   },
